@@ -1,0 +1,5 @@
+{
+  "name": "QuartierSpots",
+  "description": "A platform for neighborhood yard sales (Hof-Flohmärkte) featuring an organizer dashboard and a visitor map/list view.",
+  "requestFramePermissions": []
+}
